@@ -1,0 +1,59 @@
+<!...forms in html are what we use to collect information and send it to servers. They are made up of various input elements like text fields, checkboxes, radio buttons, and submit buttons. Forms can be styled using CSS and can also include JavaScript for added functionality. When a user submits a form, the data is sent to a specified URL for processing. Forms are essential for tasks like user registration, login, and data collection on websites....>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="" >
+        <fieldset>
+            <legend>Student details</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" placeholder="Enter your first name"><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Enter your last name"><br><br>
+        </fieldset>
+        <fieldset>
+            
+            <legend>Device details</legend>
+            <label for="device">select your device:</label>
+            <select name="device" id="device">
+                <option value="">Select a device</option>
+                <option value="laptop">Laptop</option>
+                <option value="desktop">Desktop</option>
+                <option value="tablet">Tablet</option>
+            </select><br><br>
+            <label for="device">Device:</label>
+            <input type="text" id="device" name="device" placeholder="Enter your device name"><br><br>
+
+            <label for="os">Operating System:</label>  
+            <label for="os">windows</label>
+            <input type="checkbox"id=os name="os" value="windows">
+            <label for="os">linux</label>
+            <input type="checkbox"id=os name="os" value="linux">
+            <label for="os">mac</label>
+            <input type="checkbox"id=os name="os" value="mac"><br><br>
+            <label for="version">Version:</label>
+            <label for="version1">version1</label>
+            <input type="radio"id="version1" name="version" value="version1">
+            <label for="version2">Version 2</label>
+            <input type="radio"id="version2" name="version" value="version2"><br><br>
+           
+            <textarea name="textarea" id="Message">Message</textarea><br><br>
+            <label for="Urgency">Urgency:</label>
+            <label for="low">Low</label>
+            <input type="radio"id="low" name="Urgency" value="low">
+            <label for="medium">Medium</label>
+            <input type="radio"id="medium" name="Urgency" value="medium">
+            <label for="high">High</label>
+            <input type="radio"id="high" name="Urgency" value="high"><br><br>
+            <input type="submit" value="Submit">
+        
+           
+          
+        </fieldset>
+    </form>
+</body>
+</html>
